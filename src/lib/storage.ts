@@ -17,6 +17,8 @@ import {
   sprint4Planning,
   sprint5Content,
   sprint5Planning,
+  sprint6Content,
+  sprint6Planning,
   kloonLinks,
   playlistLink,
   storyLearned,
@@ -30,7 +32,7 @@ import {
 import type { PortfolioData, UserStory } from '../types'
 
 export const STORAGE_KEY = 'portfolio-mike-schouten:v1'
-export const DATA_VERSION = 35
+export const DATA_VERSION = 36
 
 export function isPortfolioData(value: unknown): value is PortfolioData {
   if (!value || typeof value !== 'object') return false
@@ -459,6 +461,17 @@ export function migrate(data: PortfolioData): PortfolioData {
       const oud = 'LU4 · AI-tools & technieken: - (niet in deze sprint)'
       const nieuw = fresh.selfEvaluation.split('\n\n').find((r) => r.startsWith('LU4 ·'))
       if (nieuw && s5.selfEvaluation.includes(oud)) s5.selfEvaluation = s5.selfEvaluation.replace(oud, nieuw)
+    }
+  }
+
+  if (oldVersion < 36) {
+    // v36: sprint 6 volgens het sprintformulier, alleen als die nog leeg ("Nog te plannen") is.
+    const s6 = d.sprints.find((s) => s.number === 6)
+    const untouched = s6 && s6.title === 'Nog te plannen' && s6.userStories.every((u) => u.id === 's6-us1')
+    if (s6 && untouched) {
+      Object.assign(s6, structuredClone(sprint6Content))
+      s6.status = 'Afgerond'
+      s6.userStories = structuredClone(sprint6Planning)
     }
   }
 

@@ -747,6 +747,128 @@ export const sprint5Content = {
   },
 }
 
+/** Bewijs van de online 3D-racegame (sprint 6). */
+export const turboKartsLink = { id: 's6-us1-l1', label: 'Turbo Karts: online 3D-racegame', url: 'https://mikeschouten29.github.io/turbo-karts/' }
+
+/** Bewijs van het Sinterklaas-dobbelspel (sprint 6). */
+export const sinterklaasLink = { id: 's6-us2-l1', label: 'Sinterklaas-dobbelspel (app)', url: 'https://claude.ai/artifact/BduitakQKuDG2g6oherLYE' }
+
+/** Planning sprint 6, overgenomen uit het sprintformulier. */
+export const sprint6Planning: UserStory[] = [
+  {
+    id: 's6-plan-us1',
+    type: 'US',
+    story:
+      'Als student van deze minor wil ik met AI een eigen 3D-racegame bouwen, die ik online samen met vrienden kan spelen op laptop en telefoon, zodat ik leer hoe ik met AI een complete app ontwerp, test en publiceer.',
+    criteria: [
+      'Meerdere spelers kunnen online tegelijk racen, elk op een eigen apparaat, via een link of QR-code.',
+      'De game staat online via GitHub Pages en is te spelen op laptop en telefoon, met aanraakbesturing op mobiel.',
+    ],
+    qualityCriteria: [
+      'Alle personages, banen en items zijn zelf ontworpen, zonder echte personen of merken.',
+      'De game laadt en speelt zonder installatie, direct in de browser via één link.',
+      'De besturing werkt met toetsenbord en met aanraakknoppen, en is op mobiel getest op iPhone.',
+    ],
+    learned: 'Ik heb geleerd hoe ik met AI een 3D-racegame bouw die online met vrienden op verschillende apparaten speelbaar is.',
+    evidence: [turboKartsLink],
+    done: true,
+  },
+  {
+    id: 's6-plan-us2',
+    type: 'US',
+    story:
+      'Als student van deze minor wil ik met AI een Sinterklaas-dobbelspel-app bouwen, die op een iPad of laptop midden op tafel de regels, opdrachtjes en verrassingen verwerkt in het spel.',
+    criteria: [
+      'De app toont per dobbelsteenworp (1 t/m 6) een vaste regel.',
+      'Elke speler krijgt één opdrachtje met een beloning, en er verschijnen automatisch ongeveer 6 verrassingen per uur.',
+    ],
+    qualityCriteria: [
+      'De app is getest met een testronde van 5 minuten op de iPad, met controle op geluid, volledig scherm en leesbaarheid.',
+      'De app werkt via een deelbare link.',
+    ],
+    learned: 'Ik heb geleerd hoe ik met AI een app bouw die midden op tafel een spel begeleidt met regels, opdrachtjes en verrassingen.',
+    evidence: [sinterklaasLink],
+    done: true,
+  },
+  {
+    id: 's6-plan-rs1',
+    type: 'RS',
+    story:
+      'Als student van deze minor wil ik met AI een eigen Second Brain bouwen in Obsidian, zodat al mijn informatie op één plek staat, aan elkaar gelinkt is en ik er vragen aan kan stellen.',
+    criteria: [
+      'Ik heb twee manieren van ordenen vergeleken, bijvoorbeeld een platte lijst tegenover hoofd- en subpagina’s, en mijn keuze onderbouwd.',
+      'Ik heb getest of mijn Second Brain correcte antwoorden met bronnen geeft op minstens drie vragen over mezelf.',
+    ],
+    qualityCriteria: [
+      'Ik gebruik betrouwbare bronnen en vermeld ze.',
+      'Mijn conclusies volgen uit wat ik heb getest, niet uit aannames.',
+      'Mijn bevindingen staan als analyse-pagina in de Second Brain zelf, zodat het onderzoek terug te vinden is.',
+    ],
+    learned: 'Ik heb geleerd hoe ik een AI-agent met vaste spelregels en skills een Second Brain laat bouwen en bijhouden.',
+    evidence: [],
+    done: true,
+  },
+]
+
+/** Sprint 6, overgenomen uit het sprintformulier. */
+export const sprint6Content = {
+  title: 'Turbo Karts, Sinterklaas-spel & Second Brain',
+  goal: 'Met AI een online 3D-racegame bouwen (Turbo Karts), een Sinterklaas-dobbelspel-app maken voor midden op tafel, en een Second Brain in Obsidian bouwen en onderzoeken.',
+  feedback: '',
+  selfEvaluation: [
+    'LU1 · AI-impact op de beroepspraktijk: - (niet in deze sprint)',
+    'LU2 · Praktijkgerichte AI-oplossing: V. Ik heb met AI een eigen 3D-racegame gebouwd die online met meerdere spelers op laptop en telefoon speelbaar is, en een Sinterklaas-dobbelspel-app die ik heb getest in een testronde. Bewijs: https://mikeschouten29.github.io/turbo-karts/ en https://claude.ai/artifact/BduitakQKuDG2g6oherLYE',
+    'LU3 · Ethiek & verantwoord AI-gebruik: - (niet in deze sprint)',
+    'LU4 · AI-tools & technieken: V. Ik heb zelfgemaakte skills gebruikt om een Second Brain in Obsidian te bouwen, die bronnen verwerkt en vragen met bronnen beantwoordt. Bewijs: Second Brain in mijn portfolio.',
+    'LU5 · Zelfstandig & zelfsturend werken: V. Ik heb zelfstandig drie stories opgesteld en uitgevoerd, en mijn aanpak tussentijds bijgestuurd.',
+  ].join('\n\n'),
+  reflection: [
+    [
+      'Online 3D-racegame',
+      'Geleerd: hoe ik met AI een 3D-racegame bouw die online met vrienden op verschillende apparaten speelbaar is.',
+      'Behoud ik: stap voor stap bouwen en tussendoor testen op laptop én telefoon.',
+      'Doe ik anders: eerder testen met meerdere spelers tegelijk, zodat ik problemen sneller vind.',
+    ].join('\n'),
+    [
+      'Sinterklaas-dobbelspel',
+      'Geleerd: hoe ik met AI een app bouw die midden op tafel een spel begeleidt met regels, opdrachtjes en verrassingen.',
+      'Behoud ik: de app testen in een echte testronde op het apparaat waarop hij gebruikt wordt.',
+      'Doe ik anders: feedback van spelers vastleggen en die gebruiken om de app te verbeteren.',
+    ].join('\n'),
+    [
+      'Second Brain',
+      'Geleerd: hoe ik een AI-agent met vaste spelregels en skills een Second Brain laat bouwen en bijhouden.',
+      'Behoud ik: alle informatie met bronvermelding vastleggen, zodat ik altijd kan controleren waar iets vandaan komt.',
+      'Doe ik anders: mijn Second Brain volledig naar wens maken en bijhouden.',
+    ].join('\n'),
+  ].join('\n\n'),
+  nextSteps: [
+    '• Eerder testen met meerdere spelers tegelijk, zodat ik problemen sneller vind.',
+    '• Feedback van spelers vastleggen en gebruiken om mijn app te verbeteren.',
+    '• Mijn Second Brain volledig naar wens maken en bijhouden.',
+  ].join('\n'),
+  showGrow:
+    'Ik bouw met AI complete apps van idee tot publicatie: een online 3D-racegame voor meerdere spelers, een Sinterklaas-spel dat midden op tafel een spel begeleidt, en een Second Brain dat mijn informatie met bronnen bewaart.',
+  learningOutcomes: lu([0, 100, 0, 100, 100], {
+    LU2: 'V · online 3D-racegame en Sinterklaas-dobbelspel',
+    LU4: 'V · zelfgemaakte skills voor een Second Brain in Obsidian',
+    LU5: 'V · drie stories zelfstandig uitgevoerd en bijgestuurd',
+  }),
+  takeaways: {
+    learned: [
+      '• Met AI bouw ik een online 3D-racegame die op laptop en telefoon speelbaar is.',
+      '• Een app testen doe je het best in een echte testronde op het apparaat waarop hij gebruikt wordt.',
+      '• Een AI-agent met vaste spelregels en skills kan een Second Brain bouwen en bijhouden.',
+    ].join('\n'),
+    feedback: '',
+    next: [
+      '• Eerder testen met meerdere spelers tegelijk.',
+      '• Feedback van spelers vastleggen en gebruiken.',
+      '• Mijn Second Brain volledig naar wens maken.',
+    ].join('\n'),
+  },
+}
+
 /** Onderzoekspagina, gebaseerd op de research story van sprint 1. */
 export const researchContent: Research = {
   title: 'AI in sportmarketing',
@@ -1265,7 +1387,15 @@ export const sampleData: PortfolioData = {
       userStories: structuredClone(sprint5Planning),
       evidence: [],
     },
-    plannedSprint(6, 'Nog te plannen', '16 – 27 nov 2026', ''),
+    {
+      id: 'sprint-6',
+      number: 6,
+      period: '16 – 27 nov 2026',
+      status: 'Afgerond',
+      ...sprint6Content,
+      userStories: structuredClone(sprint6Planning),
+      evidence: [],
+    },
     plannedSprint(7, 'Nog te plannen', '30 nov – 11 dec 2026', ''),
     plannedSprint(8, 'Nog te plannen', '14 dec 2026 – 22 jan 2027', ''),
   ],
