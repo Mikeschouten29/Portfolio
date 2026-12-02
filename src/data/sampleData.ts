@@ -753,6 +753,12 @@ export const turboKartsLink = { id: 's6-us1-l1', label: 'Turbo Karts: online 3D-
 /** Bewijs van het Sinterklaas-dobbelspel (sprint 6). */
 export const sinterklaasLink = { id: 's6-us2-l1', label: 'Sinterklaas-dobbelspel (app)', url: 'https://claude.ai/artifact/BduitakQKuDG2g6oherLYE' }
 
+/** Bewijs van de Second Brain in Obsidian (sprint 6): de graafweergave en een voorbeeldpagina. */
+export const secondBrainLinks = [
+  { id: 's6-rs1-l1', label: 'Second Brain: graafweergave in Obsidian', url: 'https://portfolio-mikeschouten.vercel.app/bewijs/second-brain-graaf.png' },
+  { id: 's6-rs1-l2', label: 'Second Brain: voorbeeldpagina met bronvermelding', url: 'https://portfolio-mikeschouten.vercel.app/bewijs/second-brain-pagina.png' },
+]
+
 /** Planning sprint 6, overgenomen uit het sprintformulier. */
 export const sprint6Planning: UserStory[] = [
   {
@@ -805,7 +811,7 @@ export const sprint6Planning: UserStory[] = [
       'Mijn bevindingen staan als analyse-pagina in de Second Brain zelf, zodat het onderzoek terug te vinden is.',
     ],
     learned: 'Ik heb geleerd hoe ik een AI-agent met vaste spelregels en skills een Second Brain laat bouwen en bijhouden.',
-    evidence: [],
+    evidence: structuredClone(secondBrainLinks),
     done: true,
   },
 ]

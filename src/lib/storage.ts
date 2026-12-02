@@ -19,6 +19,7 @@ import {
   sprint5Planning,
   sprint6Content,
   sprint6Planning,
+  secondBrainLinks,
   kloonLinks,
   playlistLink,
   storyLearned,
@@ -32,7 +33,7 @@ import {
 import type { PortfolioData, UserStory } from '../types'
 
 export const STORAGE_KEY = 'portfolio-mike-schouten:v1'
-export const DATA_VERSION = 36
+export const DATA_VERSION = 37
 
 export function isPortfolioData(value: unknown): value is PortfolioData {
   if (!value || typeof value !== 'object') return false
@@ -472,6 +473,16 @@ export function migrate(data: PortfolioData): PortfolioData {
       Object.assign(s6, structuredClone(sprint6Content))
       s6.status = 'Afgerond'
       s6.userStories = structuredClone(sprint6Planning)
+    }
+  }
+
+  if (oldVersion < 37) {
+    // v37: schermafbeeldingen van de Second Brain als bewijs bij de Second Brain-story van sprint 6.
+    const story = d.sprints.find((s) => s.number === 6)?.userStories.find((u) => u.id === 's6-plan-rs1')
+    if (story) {
+      for (const link of secondBrainLinks) {
+        if (!story.evidence.some((e) => e.url === link.url)) story.evidence.push({ ...link })
+      }
     }
   }
 
