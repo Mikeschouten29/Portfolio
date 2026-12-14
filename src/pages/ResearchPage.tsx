@@ -24,6 +24,7 @@ import { EditableList, EditableText } from '../components/editable'
 import { Expandable } from '../components/Expandable'
 import { ResearchVisual } from '../components/ResearchVisual'
 import { SourceList } from '../components/SourceList'
+import { BeroepsrolOnderzoek } from '../components/BeroepsrolOnderzoek'
 import { TargetCoachToets } from '../components/TargetCoachToets'
 import { PageHeader, SectionTitle } from '../components/PageHeader'
 import { Badge, Button, Card, IconButton, PriorityBadge, Reveal } from '../components/ui'
@@ -191,8 +192,9 @@ export function ResearchPage({ param }: { param?: string }) {
   const index = Math.min(Math.max(Number(param) || 1, 1), all.length) - 1
   const r = all[index]
   const hasCase = Boolean(r.caseStudy)
-  // Onderzoek 3 (TargetCoach-toets) heeft een eigen, vaste weergave.
+  // Onderzoek 3 (TargetCoach-toets) en Onderzoek 4 (beroepsrol) hebben een eigen, vaste weergave.
   const isToets = r.toets === 'targetcoach'
+  const isBeroepsrol = r.toets === 'beroepsrol'
   const toetsIndex = all.findIndex((x) => x.toets === 'targetcoach')
   const [view, setView] = useState<'visual' | 'full'>('visual')
   const showVisual = Boolean(r.visual) && view === 'visual' && !editMode
@@ -290,7 +292,9 @@ export function ResearchPage({ param }: { param?: string }) {
         </div>
       )}
 
-      {isToets ? (
+      {isBeroepsrol ? (
+        <BeroepsrolOnderzoek research={r} />
+      ) : isToets ? (
         <TargetCoachToets research={r} />
       ) : showVisual ? (
         <Reveal>

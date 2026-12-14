@@ -1237,6 +1237,36 @@ export const targetCoachToets: Research = {
   ],
 }
 
+/** Onderzoek 4: AI-impact op mijn beroepsrol. Inhoud overgenomen uit mijn eigen onderzoekspagina; hypotheses en "nog niet gedaan" staan er zo in. */
+export const beroepsrolOnderzoek: Research = {
+  title: 'AI-impact op mijn beroepsrol',
+  intro:
+    'Voor een beroepsrol die ik zelf heb gekozen, analyseer ik welke taken door AI veranderen en waar AI kansen biedt. Ik onderbouw dat met eigen onderzoek en bepaal welke AI-vaardigheden ik daarom ontwikkel.',
+  question:
+    'Hoe verandert AI mijn gekozen beroepsrol, AI-bouwer en procesautomatiseerder in een sport- of opvangorganisatie, en welke AI-vaardigheden ontwikkel ik daarom?',
+  subQuestions: ['Welke taken veranderen door AI?', 'Waar biedt AI kansen?', 'Welke AI-vaardigheden ontwikkel ik?'],
+  toets: 'beroepsrol',
+  method:
+    'Een vragenlijst over mezelf (27 meerkeuzevragen), bronnen over sport en opvang en beschrijvingen van rollen en functies. Een deel van het zoeken en de eerste opzetten deed AI. De keuzes en het oordeel zijn van mij.',
+  // De resultaten staan als klikbare onderdelen in de eigen weergave (BeroepsrolOnderzoek).
+  results: [],
+  insights: [
+    'Het verschil tussen in dienst en een eigen route is te klein om op te kiezen, en één score kan de uitkomst omdraaien. Een eigen route scoort bij mij een 5 op verdienen en impact, wat een best-case kan zijn. Eerst in dienst en daarnaast bouwen past bij mijn waarden. Dit is nog te toetsen.',
+    'Kernidee (hypothese, nog te toetsen): AI maakt bouwen goedkoper en sneller. De waarde van de rol verschuift van kunnen bouwen naar weten wat je moet bouwen, goed controleren en het in gebruik houden.',
+    'De rol is realistisch, maar in de sport waarschijnlijk onderdeel van een bredere functie. Ik zie haar daarom als een rol binnen een organisatie met een AI-focus.',
+    'Voorlopig: mijn richting is een rol als AI-bouwer en procesautomatiseerder, in dienst of als eigen ondernemer. De definitieve keuze maak ik na mijn proefprojecten.',
+    'Stand van zaken: mijn rolkeuze en taakanalyse zijn nog hypotheses, en mijn bronnen zijn een eerste verkenning.',
+  ],
+  sources: [
+    { id: 'br-uva', title: 'UvA/Mulier', author: '', year: '', url: 'https://www.uva.nl/en/news/2026/sport-innovation-needs-investment-in-people-and-collaboration' },
+    { id: 'br-nocnsf', title: 'NOC*NSF', author: '', year: '', url: 'https://cdn.nocnsf.nl/media/mwhg1ckm/2509-kennissessie-ai.pdf' },
+    { id: 'br-kot', title: 'Kinderopvangtotaal', author: '', year: '', url: 'https://www.kinderopvangtotaal.nl/kunstmatige-intelligentie-in-de-kinderopvang-eng-of-onmisbaar/' },
+    { id: 'br-kow', title: 'Kinderopvang Werkt', author: '', year: '', url: 'https://www.kinderopvang-werkt.nl/werk-anders-organiseren/hulpmiddel-of-hindernis-de-invloed-van-technologie-in-kinderopvang' },
+    { id: 'br-legiscope', title: 'Legiscope', author: '', year: '', url: 'https://www.legiscope.com/blog/avg-kinderopvang.html' },
+    { id: 'br-ditc', title: 'Dutch IT Channel', author: '', year: '', url: 'https://www.dutchitchannel.nl/news/721439/toezichthouder-waarschuwt-voor-risicos-bij-gebruik-ai-chatbots-op-werkvloer' },
+  ],
+}
+
 export const sampleData: PortfolioData = {
   version: 23,
   profile: {
@@ -1316,7 +1346,7 @@ export const sampleData: PortfolioData = {
     },
   ],
   research: structuredClone(researchContent),
-  extraResearch: [structuredClone(aiEthicsResearch), structuredClone(targetCoachToets)],
+  extraResearch: [structuredClone(aiEthicsResearch), structuredClone(targetCoachToets), structuredClone(beroepsrolOnderzoek)],
   roadmap: [
     {
       id: 'r1',

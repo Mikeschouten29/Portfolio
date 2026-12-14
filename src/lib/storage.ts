@@ -1,5 +1,6 @@
 import {
   aiEthicsResearch,
+  beroepsrolOnderzoek,
   caseStepLabels,
   minorLearningOutcomes,
   posterLink,
@@ -33,7 +34,7 @@ import {
 import type { PortfolioData, UserStory } from '../types'
 
 export const STORAGE_KEY = 'portfolio-mike-schouten:v1'
-export const DATA_VERSION = 37
+export const DATA_VERSION = 38
 
 export function isPortfolioData(value: unknown): value is PortfolioData {
   if (!value || typeof value !== 'object') return false
@@ -484,6 +485,11 @@ export function migrate(data: PortfolioData): PortfolioData {
         if (!story.evidence.some((e) => e.url === link.url)) story.evidence.push({ ...link })
       }
     }
+  }
+
+  if (oldVersion < 38 && !d.extraResearch.some((r) => r.title === beroepsrolOnderzoek.title)) {
+    // v38: Onderzoek 4, AI-impact op mijn beroepsrol. Alleen toevoegen, er wordt niets overschreven.
+    d.extraResearch.push(structuredClone(beroepsrolOnderzoek))
   }
 
   d.version = DATA_VERSION
