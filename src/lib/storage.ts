@@ -36,7 +36,7 @@ import {
 import type { PortfolioData, UserStory } from '../types'
 
 export const STORAGE_KEY = 'portfolio-mike-schouten:v1'
-export const DATA_VERSION = 39
+export const DATA_VERSION = 40
 
 export function isPortfolioData(value: unknown): value is PortfolioData {
   if (!value || typeof value !== 'object') return false
@@ -503,6 +503,12 @@ export function migrate(data: PortfolioData): PortfolioData {
       s7.status = 'Afgerond'
       s7.userStories = structuredClone(sprint7Planning)
     }
+  }
+
+  if (oldVersion < 40) {
+    // v40: sprint 7 loopt van 3 tot 17 december (alleen als de periode nog de oude standaard is).
+    const s7 = d.sprints.find((s) => s.number === 7)
+    if (s7 && s7.period === '30 nov – 11 dec 2026') s7.period = '3 – 17 dec 2026'
   }
 
   d.version = DATA_VERSION

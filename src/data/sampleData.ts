@@ -1558,7 +1558,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-7',
       number: 7,
-      period: '30 nov – 11 dec 2026',
+      period: '3 – 17 dec 2026',
       status: 'Afgerond',
       ...sprint7Content,
       userStories: structuredClone(sprint7Planning),
