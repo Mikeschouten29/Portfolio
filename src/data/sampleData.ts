@@ -1504,7 +1504,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-1',
       number: 1,
-      period: '31 aug – 11 sep 2026',
+      period: '3 – 17 sep 2026',
       status: 'Afgerond',
       ...sprint1Content,
       userStories: sprint1Planning.map((u) => ({ ...structuredClone(u), done: true })),
@@ -1513,7 +1513,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-2',
       number: 2,
-      period: '14 – 25 sep 2026',
+      period: '17 sep – 1 okt 2026',
       status: 'Afgerond',
       ...sprint2Content,
       userStories: [...sprint2Planning, youngOnesStory].map((u) => ({ ...structuredClone(u), done: true })),
@@ -1522,7 +1522,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-3',
       number: 3,
-      period: '28 sep – 9 okt 2026',
+      period: '1 – 15 okt 2026',
       status: 'Afgerond',
       ...sprint3Content,
       userStories: structuredClone(sprint3Planning),
@@ -1531,7 +1531,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-4',
       number: 4,
-      period: '12 – 30 okt 2026',
+      period: '15 okt – 5 nov 2026',
       status: 'Afgerond',
       ...sprint4Content,
       userStories: structuredClone(sprint4Planning),
@@ -1540,7 +1540,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-5',
       number: 5,
-      period: '2 – 13 nov 2026',
+      period: '5 – 19 nov 2026',
       status: 'Afgerond',
       ...sprint5Content,
       userStories: structuredClone(sprint5Planning),
@@ -1549,7 +1549,7 @@ export const sampleData: PortfolioData = {
     {
       id: 'sprint-6',
       number: 6,
-      period: '16 – 27 nov 2026',
+      period: '19 nov – 3 dec 2026',
       status: 'Afgerond',
       ...sprint6Content,
       userStories: structuredClone(sprint6Planning),
@@ -1564,6 +1564,6 @@ export const sampleData: PortfolioData = {
       userStories: structuredClone(sprint7Planning),
       evidence: [],
     },
-    plannedSprint(8, 'Nog te plannen', '14 dec 2026 – 22 jan 2027', ''),
+    plannedSprint(8, 'Nog te plannen', '17 dec 2026 – 14 jan 2027', ''),
   ],
 }

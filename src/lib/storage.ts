@@ -36,7 +36,7 @@ import {
 import type { PortfolioData, UserStory } from '../types'
 
 export const STORAGE_KEY = 'portfolio-mike-schouten:v1'
-export const DATA_VERSION = 40
+export const DATA_VERSION = 41
 
 export function isPortfolioData(value: unknown): value is PortfolioData {
   if (!value || typeof value !== 'object') return false
@@ -509,6 +509,23 @@ export function migrate(data: PortfolioData): PortfolioData {
     // v40: sprint 7 loopt van 3 tot 17 december (alleen als de periode nog de oude standaard is).
     const s7 = d.sprints.find((s) => s.number === 7)
     if (s7 && s7.period === '30 nov – 11 dec 2026') s7.period = '3 – 17 dec 2026'
+  }
+
+  if (oldVersion < 41) {
+    // v41: periodes van de sprints volgens de semesterplanning (alleen als de periode nog de oude standaard is).
+    const perioden: Record<number, [string, string]> = {
+      1: ['31 aug – 11 sep 2026', '3 – 17 sep 2026'],
+      2: ['14 – 25 sep 2026', '17 sep – 1 okt 2026'],
+      3: ['28 sep – 9 okt 2026', '1 – 15 okt 2026'],
+      4: ['12 – 30 okt 2026', '15 okt – 5 nov 2026'],
+      5: ['2 – 13 nov 2026', '5 – 19 nov 2026'],
+      6: ['16 – 27 nov 2026', '19 nov – 3 dec 2026'],
+      8: ['14 dec 2026 – 22 jan 2027', '17 dec 2026 – 14 jan 2027'],
+    }
+    for (const s of d.sprints) {
+      const p = perioden[s.number]
+      if (p && s.period === p[0]) s.period = p[1]
+    }
   }
 
   d.version = DATA_VERSION
