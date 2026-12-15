@@ -20,6 +20,8 @@ import {
   sprint5Planning,
   sprint6Content,
   sprint6Planning,
+  sprint7Content,
+  sprint7Planning,
   secondBrainLinks,
   kloonLinks,
   playlistLink,
@@ -34,7 +36,7 @@ import {
 import type { PortfolioData, UserStory } from '../types'
 
 export const STORAGE_KEY = 'portfolio-mike-schouten:v1'
-export const DATA_VERSION = 38
+export const DATA_VERSION = 39
 
 export function isPortfolioData(value: unknown): value is PortfolioData {
   if (!value || typeof value !== 'object') return false
@@ -490,6 +492,17 @@ export function migrate(data: PortfolioData): PortfolioData {
   if (oldVersion < 38 && !d.extraResearch.some((r) => r.title === beroepsrolOnderzoek.title)) {
     // v38: Onderzoek 4, AI-impact op mijn beroepsrol. Alleen toevoegen, er wordt niets overschreven.
     d.extraResearch.push(structuredClone(beroepsrolOnderzoek))
+  }
+
+  if (oldVersion < 39) {
+    // v39: sprint 7 volgens het sprintformulier, alleen als die nog leeg ("Nog te plannen") is.
+    const s7 = d.sprints.find((s) => s.number === 7)
+    const untouched = s7 && s7.title === 'Nog te plannen' && s7.userStories.every((u) => u.id === 's7-us1')
+    if (s7 && untouched) {
+      Object.assign(s7, structuredClone(sprint7Content))
+      s7.status = 'Afgerond'
+      s7.userStories = structuredClone(sprint7Planning)
+    }
   }
 
   d.version = DATA_VERSION

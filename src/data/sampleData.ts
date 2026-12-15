@@ -875,6 +875,129 @@ export const sprint6Content = {
   },
 }
 
+/** Bewijs sprint 7: de AI-kloon met het tabblad Brein, Onderzoek 4 en de sollicitatiecoach. */
+export const kloonBreinLink = { id: 's7-us1-l1', label: 'AI-kloon met Second Brain (tabblad Brein)', url: 'https://kloon-mike-schouten.vercel.app/k/mike-schouten' }
+export const onderzoek4Link = { id: 's7-rs1-l1', label: 'Onderzoek 4: AI-impact op mijn beroepsrol', url: 'https://portfolio-mikeschouten.vercel.app/#/onderzoek/4' }
+export const sollicitatieCoachLink = { id: 's7-us2-l1', label: 'Sollicitatiecoach (app)', url: 'https://claude.ai/artifact/FsTAv4jmfcXxD7qK9f9Ndm' }
+
+/** Planning sprint 7, overgenomen uit het sprintformulier. */
+export const sprint7Planning: UserStory[] = [
+  {
+    id: 's7-plan-us1',
+    type: 'US',
+    story:
+      'Als student van deze minor wil ik met AI mijn AI-kloon koppelen aan mijn Second Brain en de kennis laten zien als een kaart (Brein).',
+    criteria: [
+      'De kloon beantwoordt vragen op basis van mijn Second Brain en toont bij elk antwoord de gebruikte bronnen.',
+      'Een nieuwe bron die ik in mijn Second Brain zet, kan mijn kloon na een commando vertellen.',
+      'Het tabblad Brein toont mijn Second Brain als kaart, en bij een antwoord lichten de gebruikte pagina’s op.',
+    ],
+    qualityCriteria: [
+      'Er staan geen privégegevens (geboortedatum, adres, telefoonnummer) in de openbare kloon.',
+      'Ik heb de kloon getest op laptop en telefoon, met minstens drie vragen over mezelf waarvan de antwoorden kloppen met mijn bronnen.',
+    ],
+    learned: 'Ik heb geleerd hoe ik mijn AI-kloon koppel aan mijn Second Brain, zodat hij antwoorden met bronnen geeft en mijn kennis als kaart toont.',
+    evidence: [kloonBreinLink],
+    done: true,
+  },
+  {
+    id: 's7-plan-rs1',
+    type: 'RS',
+    story:
+      'Als student van deze minor wil ik met AI een interactieve portfoliopagina bouwen waarin ik de AI-impact op een zelfgekozen beroepsrol onderzoek (taken, kansen en vaardigheden).',
+    criteria: [
+      'De pagina bevat de onderdelen over mij, beroepsrol, banen, taken, kansen, onderzoek, vaardigheden en AI-gebruik.',
+      'De analyse laat per taak zien hoe sterk AI ingrijpt, waar AI kansen biedt en wat menselijk blijft.',
+      'Mijn eigen antwoorden, waarden en scores staan erin.',
+    ],
+    qualityCriteria: [
+      'Mijn conclusies volgen uit mijn vragenlijst en bronnen, niet uit aannames.',
+      'De pagina werkt zonder installatie in de browser, op laptop en telefoon, en ik heb dat zelf getest.',
+      'Ik gebruik betrouwbare bronnen en vermeld ze met een link.',
+    ],
+    learned: 'Ik heb geleerd hoe ik met AI een interactieve onderzoekspagina bouw waarin ik op taken, kansen en vaardigheden kan klikken, in plaats van veel tekst te lezen.',
+    evidence: [onderzoek4Link],
+    done: true,
+  },
+  {
+    id: 's7-plan-us2',
+    type: 'US',
+    story:
+      'Als student van deze minor wil ik met AI een eigen sollicitatiecoach-app bouwen, waarmee ik mijn sollicitaties bijhoud, een motivatiebrief laat schrijven en een sollicitatiegesprek oefen.',
+    criteria: [
+      'De app heeft een tracker waarin ik sollicitaties kan toevoegen, bewerken en verwijderen.',
+      'De app schrijft met AI een motivatiebrief op basis van mijn cv en een vacature.',
+      'Mijn sollicitaties en mijn cv blijven bewaard als ik de pagina sluit en weer open, en zijn alleen voor mij zichtbaar.',
+    ],
+    qualityCriteria: [
+      'De app werkt zonder API-key in de browser.',
+      'De app is getest met minstens drie echte vacatures. Ik heb gecontroleerd of de brief klinkt als mijn eigen tekst.',
+    ],
+    learned: 'Ik heb geleerd hoe ik een app bouw waarin AI een motivatiebrief schrijft op basis van mijn cv en een vacature, en waarin ik mijn sollicitaties bijhoud.',
+    evidence: [sollicitatieCoachLink],
+    done: true,
+  },
+]
+
+/** Sprint 7, overgenomen uit het sprintformulier. */
+export const sprint7Content = {
+  title: 'Kloon met Second Brain, Onderzoek 4 & sollicitatiecoach',
+  goal: 'Mijn AI-kloon koppelen aan mijn Second Brain, de AI-impact op mijn beroepsrol onderzoeken in een interactieve pagina, en een sollicitatiecoach-app bouwen.',
+  feedback: '',
+  selfEvaluation: [
+    'LU1 · AI-impact op de beroepspraktijk: V. Ik heb onderzocht hoe AI de taken in mijn zelfgekozen beroepsrol verandert, waar AI kansen biedt en welke AI-vaardigheden ik daarom ontwikkel. Bewijs: Onderzoek 4 in mijn portfolio. https://portfolio-mikeschouten.vercel.app/#/onderzoek/4',
+    'LU2 · Praktijkgerichte AI-oplossing: V. Ik heb mijn AI-kloon gekoppeld aan mijn Second Brain, zodat hij antwoorden met bronnen geeft en mijn kennis als kaart toont. Ook heb ik een sollicitatiecoach-app gebouwd die een motivatiebrief schrijft en mijn sollicitaties bijhoudt. Bewijs: Kloon en sollicitatiecoach.',
+    'LU3 · Ethiek & verantwoord AI-gebruik: - (niet in deze sprint)',
+    'LU4 · AI-tools & technieken: - (niet in deze sprint)',
+    'LU5 · Zelfstandig & zelfsturend werken: V. Ik heb zelfstandig drie stories opgesteld en uitgevoerd, en mijn aanpak bijgestuurd: mijn onderzoekspagina heb ik korter en interactiever gemaakt. Bewijs: mijn sprintplanning en Onderzoek 4.',
+  ].join('\n\n'),
+  reflection: [
+    [
+      'AI-kloon met Second Brain',
+      'Geleerd: hoe ik mijn AI-kloon koppel aan mijn Second Brain, zodat hij antwoorden met bronnen geeft en mijn kennis als kaart toont.',
+      'Behoud ik: bij elk antwoord de bronnen laten zien en testen of de antwoorden kloppen met mijn eigen bronnen.',
+      'Doe ik anders: privégegevens, zoals geboortedatum, adres en telefoonnummer, vooraf uit de openbare kloon houden.',
+    ].join('\n'),
+    [
+      'Interactieve onderzoekspagina',
+      'Geleerd: hoe ik met AI een interactieve onderzoekspagina bouw waarin ik op taken, kansen en vaardigheden kan klikken, in plaats van veel tekst te lezen.',
+      'Behoud ik: mijn conclusies laten volgen uit mijn vragenlijst en bronnen.',
+      'Doe ik anders: eerder kiezen voor een interactieve opzet met weinig tekst, in plaats van eerst veel tekst schrijven en het daarna inkorten.',
+    ].join('\n'),
+    [
+      'Sollicitatiecoach',
+      'Geleerd: hoe ik een app bouw waarin AI een motivatiebrief schrijft op basis van mijn cv en een vacature, en waarin ik mijn sollicitaties bijhoud.',
+      'Behoud ik: de brief altijd zelf nalezen of hij klinkt als mijn eigen tekst.',
+      'Doe ik anders: eerder bedenken waar ik mijn cv en sollicitaties opsla, zodat alleen ik ze kan zien.',
+    ].join('\n'),
+  ].join('\n\n'),
+  nextSteps: [
+    '• Privégegevens vooraf uit de openbare kloon houden.',
+    '• Eerder kiezen voor een interactieve opzet met weinig tekst, in plaats van eerst veel tekst schrijven en het daarna inkorten.',
+    '• Eerder bedenken waar ik mijn cv en sollicitaties opsla, zodat alleen ik ze kan zien.',
+  ].join('\n'),
+  showGrow:
+    'Ik bouw mijn eigen AI-toepassingen verder uit: mijn kloon geeft nu antwoorden met bronnen uit mijn Second Brain, mijn onderzoek staat als interactieve pagina in mijn portfolio en ik heb een sollicitatiecoach gebouwd die een motivatiebrief schrijft.',
+  learningOutcomes: lu([100, 100, 0, 0, 100], {
+    LU1: 'V · Onderzoek 4: AI-impact op mijn beroepsrol',
+    LU2: 'V · AI-kloon met Second Brain en sollicitatiecoach',
+    LU5: 'V · drie stories zelfstandig uitgevoerd en bijgestuurd',
+  }),
+  takeaways: {
+    learned: [
+      '• Mijn AI-kloon geeft antwoorden met bronnen uit mijn Second Brain en toont die kennis als kaart.',
+      '• Een interactieve opzet met weinig tekst werkt beter dan veel tekst.',
+      '• Een app kan met AI een motivatiebrief schrijven en mijn sollicitaties bijhouden.',
+    ].join('\n'),
+    feedback: '',
+    next: [
+      '• Privégegevens vooraf uit de openbare kloon houden.',
+      '• Eerder kiezen voor een interactieve opzet met weinig tekst.',
+      '• Eerder bedenken waar ik mijn cv en sollicitaties opsla.',
+    ].join('\n'),
+  },
+}
+
 /** Onderzoekspagina, gebaseerd op de research story van sprint 1. */
 export const researchContent: Research = {
   title: 'AI in sportmarketing',
@@ -1432,7 +1555,15 @@ export const sampleData: PortfolioData = {
       userStories: structuredClone(sprint6Planning),
       evidence: [],
     },
-    plannedSprint(7, 'Nog te plannen', '30 nov – 11 dec 2026', ''),
+    {
+      id: 'sprint-7',
+      number: 7,
+      period: '30 nov – 11 dec 2026',
+      status: 'Afgerond',
+      ...sprint7Content,
+      userStories: structuredClone(sprint7Planning),
+      evidence: [],
+    },
     plannedSprint(8, 'Nog te plannen', '14 dec 2026 – 22 jan 2027', ''),
   ],
 }
